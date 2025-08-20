@@ -1,0 +1,245 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Crimson+Text:wght@400;600;700&family=JetBrains+Mono:wght@400;500&display=swap');
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --background: hsl(210 25% 97%);
+  --foreground: hsl(220 26% 14%);
+  --card: hsl(0 0% 100%);
+  --card-foreground: hsl(220 26% 14%);
+  --popover: hsl(0 0% 100%);
+  --popover-foreground: hsl(220 26% 14%);
+  --primary: hsl(220 40% 18%);
+  --primary-foreground: hsl(0 0% 100%);
+  --secondary: hsl(43 96% 56%);
+  --secondary-foreground: hsl(220 26% 14%);
+  --muted: hsl(210 17% 94%);
+  --muted-foreground: hsl(215 16% 47%);
+  --accent: hsl(43 96% 56% / 0.1);
+  --accent-foreground: hsl(43 96% 56%);
+  --destructive: hsl(0 84% 60%);
+  --destructive-foreground: hsl(0 0% 100%);
+  --border: hsl(214 15% 91%);
+  --input: hsl(214 15% 95%);
+  --ring: hsl(220 40% 18%);
+  --chart-1: hsl(220 40% 18%);
+  --chart-2: hsl(43 96% 56%);
+  --chart-3: hsl(214 32% 54%);
+  --chart-4: hsl(142 76% 36%);
+  --chart-5: hsl(338 78% 54%);
+  --sidebar: hsl(220 40% 18%);
+  --sidebar-foreground: hsl(210 40% 98%);
+  --sidebar-primary: hsl(43 96% 56%);
+  --sidebar-primary-foreground: hsl(220 40% 18%);
+  --sidebar-accent: hsl(43 96% 56% / 0.12);
+  --sidebar-accent-foreground: hsl(43 96% 56%);
+  --sidebar-border: hsl(220 32% 22%);
+  --sidebar-ring: hsl(43 96% 56%);
+  --dashboard-bg: hsl(210 25% 97%);
+  --dashboard-card: hsl(0 0% 100%);
+  --legal-gold: hsl(43 96% 56%);
+  --legal-navy: hsl(220 40% 18%);
+  --legal-blue: hsl(214 32% 54%);
+  --font-sans: 'Inter', 'Segoe UI', system-ui, sans-serif;
+  --font-serif: 'Georgia', 'Times New Roman', serif;
+  --font-mono: 'Consolas', 'Monaco', monospace;
+  --radius: 0.875rem;
+  --shadow-2xs: 0px 2px 0px 0px hsl(202.8169 89.1213% 53.1373% / 0.00);
+  --shadow-xs: 0px 2px 0px 0px hsl(202.8169 89.1213% 53.1373% / 0.00);
+  --shadow-sm: 0px 1px 2px 0px hsl(0 0% 0% / 0.05);
+  --shadow: 0px 1px 3px 0px hsl(0 0% 0% / 0.1), 0px 1px 2px -1px hsl(0 0% 0% / 0.1);
+  --shadow-md: 0px 4px 6px -1px hsl(0 0% 0% / 0.1), 0px 2px 4px -2px hsl(0 0% 0% / 0.1);
+  --shadow-lg: 0px 10px 15px -3px hsl(0 0% 0% / 0.1), 0px 4px 6px -4px hsl(0 0% 0% / 0.1);
+  --shadow-xl: 0px 20px 25px -5px hsl(0 0% 0% / 0.1), 0px 8px 10px -6px hsl(0 0% 0% / 0.1);
+  --shadow-2xl: 0px 25px 50px -12px hsl(0 0% 0% / 0.25);
+  --tracking-normal: 0em;
+  --spacing: 0.25rem;
+}
+
+/* Professional Legal Styling */
+.professional-gradient {
+  background: linear-gradient(135deg, var(--legal-navy) 0%, hsl(220 35% 25%) 50%, var(--legal-gold) 100%);
+}
+
+.legal-header-gradient {
+  background: linear-gradient(180deg, hsl(0 0% 100%) 0%, hsl(210 20% 98%) 100%);
+  border-bottom: 1px solid hsl(214 15% 91%);
+  box-shadow: 0 1px 3px 0 hsl(220 40% 18% / 0.08);
+}
+
+.gold-accent {
+  background: linear-gradient(135deg, var(--legal-gold) 0%, hsl(43 85% 62%) 100%);
+}
+
+.legal-card {
+  background: hsl(0 0% 100%);
+  border: 1px solid hsl(214 15% 91%);
+  border-radius: 8px;
+  box-shadow: 0 1px 3px 0 hsl(220 40% 18% / 0.06), 0 1px 2px 0 hsl(220 40% 18% / 0.04);
+  transition: all 0.2s ease-in-out;
+}
+
+.legal-card:hover {
+  box-shadow: 0 4px 6px -1px hsl(220 40% 18% / 0.08), 0 2px 4px -1px hsl(220 40% 18% / 0.06);
+  transform: translateY(-1px);
+}
+
+.card-hover {
+  transition: all 0.3s cubic-bezier(0.4, 0.0, 0.2, 1);
+}
+
+.card-hover:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+}
+
+.legal-shadow {
+  box-shadow: 0 4px 6px -1px rgba(30, 64, 175, 0.1), 0 2px 4px -1px rgba(30, 64, 175, 0.06);
+}
+
+.gold-shadow {
+  box-shadow: 0 4px 6px -1px rgba(212, 175, 55, 0.2), 0 2px 4px -1px rgba(212, 175, 55, 0.1);
+}
+
+.text-gradient {
+  background: linear-gradient(135deg, var(--legal-blue) 0%, var(--legal-gold) 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.sidebar-gradient {
+  background: linear-gradient(180deg, var(--legal-navy) 0%, hsl(220 35% 22%) 100%);
+}
+
+.legal-sidebar-brand {
+  background: linear-gradient(135deg, var(--legal-gold) 0%, hsl(43 85% 62%) 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  font-weight: 700;
+  font-size: 1.25rem;
+  letter-spacing: -0.025em;
+}
+
+/* Professional Typography */
+.font-display {
+  font-family: var(--font-serif);
+  font-weight: 600;
+  letter-spacing: -0.025em;
+}
+
+.font-legal {
+  font-family: var(--font-sans);
+  font-weight: 500;
+  letter-spacing: -0.01em;
+}
+
+/* Sophisticated Borders */
+.border-legal {
+  border: 1px solid hsl(210 15% 90%);
+  border-top: 3px solid var(--legal-gold);
+}
+
+.border-gold-accent {
+  border-left: 4px solid var(--legal-gold);
+}
+
+.dark {
+  --background: hsl(0 0% 0%);
+  --foreground: hsl(200 6.6667% 91.1765%);
+  --card: hsl(228 9.8039% 10%);
+  --card-foreground: hsl(0 0% 85.0980%);
+  --popover: hsl(0 0% 0%);
+  --popover-foreground: hsl(200 6.6667% 91.1765%);
+  --primary: hsl(203.7736 87.6033% 52.5490%);
+  --primary-foreground: hsl(0 0% 100%);
+  --secondary: hsl(195.0000 15.3846% 94.9020%);
+  --secondary-foreground: hsl(210 25% 7.8431%);
+  --muted: hsl(0 0% 9.4118%);
+  --muted-foreground: hsl(210 3.3898% 46.2745%);
+  --accent: hsl(205.7143 70% 7.8431%);
+  --accent-foreground: hsl(203.7736 87.6033% 52.5490%);
+  --destructive: hsl(356.3033 90.5579% 54.3137%);
+  --destructive-foreground: hsl(0 0% 100%);
+  --border: hsl(210 5.2632% 14.9020%);
+  --input: hsl(207.6923 27.6596% 18.4314%);
+  --ring: hsl(202.8169 89.1213% 53.1373%);
+  --chart-1: hsl(203.8863 88.2845% 53.1373%);
+  --chart-2: hsl(159.7826 100% 36.0784%);
+  --chart-3: hsl(42.0290 92.8251% 56.2745%);
+  --chart-4: hsl(147.1429 78.5047% 41.9608%);
+  --chart-5: hsl(341.4894 75.2000% 50.9804%);
+  --sidebar: hsl(228 12% 11%);
+  --sidebar-foreground: hsl(0 0% 100%);
+  --sidebar-primary: hsl(249 74% 68%);
+  --sidebar-primary-foreground: hsl(0 0% 100%);
+  --sidebar-accent: hsl(249 74% 68% / 0.2);
+  --sidebar-accent-foreground: hsl(249 74% 68%);
+  --sidebar-border: hsl(228 12% 18%);
+  --sidebar-ring: hsl(249 74% 68%);
+  --dashboard-bg: hsl(222 14% 96%);
+  --dashboard-card: hsl(0 0% 100%);
+  --font-sans: 'Poppins', sans-serif;
+  --font-serif: Georgia, serif;
+  --font-mono: Menlo, monospace;
+  --radius: 0.75rem;
+  --shadow-2xs: 0px 2px 0px 0px hsl(202.8169 89.1213% 53.1373% / 0.00);
+  --shadow-xs: 0px 2px 0px 0px hsl(202.8169 89.1213% 53.1373% / 0.00);
+  --shadow-sm: 0px 1px 2px 0px hsl(0 0% 0% / 0.05);
+  --shadow: 0px 1px 3px 0px hsl(0 0% 0% / 0.1), 0px 1px 2px -1px hsl(0 0% 0% / 0.1);
+  --shadow-md: 0px 4px 6px -1px hsl(0 0% 0% / 0.1), 0px 2px 4px -2px hsl(0 0% 0% / 0.1);
+  --shadow-lg: 0px 10px 15px -3px hsl(0 0% 0% / 0.1), 0px 4px 6px -4px hsl(0 0% 0% / 0.1);
+  --shadow-xl: 0px 20px 25px -5px hsl(0 0% 0% / 0.1), 0px 8px 10px -6px hsl(0 0% 0% / 0.1);
+  --shadow-2xl: 0px 25px 50px -12px hsl(0 0% 0% / 0.25);
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply font-sans antialiased bg-[var(--dashboard-bg)] text-foreground;
+  }
+}
+
+/* Custom scrollbar for webkit browsers */
+::-webkit-scrollbar {
+  width: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: #f1f1f1;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #c1c1c1;
+  border-radius: 3px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #a8a8a8;
+}
+
+/* Custom range slider styling */
+.range-slider::-webkit-slider-thumb {
+  appearance: none;
+  height: 20px;
+  width: 20px;
+  border-radius: 50%;
+  background: var(--sidebar-primary);
+  cursor: pointer;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.2);
+}
+
+.range-slider::-moz-range-thumb {
+  height: 20px;
+  width: 20px;
+  border-radius: 50%;
+  background: var(--sidebar-primary);
+  cursor: pointer;
+  border: none;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.2);
+}

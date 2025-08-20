@@ -1,0 +1,107 @@
+📊 Pipeline de Clasificación y Seguimiento del Lead — Área de Migración
+1. Pre-contacto (Registro inicial)
+
+Recepción del lead (Zoho CRM o Google Sheet sincronizado).
+
+Campos mínimos:
+
+Nombre completo
+
+Teléfono / Email
+
+Ciudad / Estado
+
+Fuente del lead (brochure, digital, referido, etc.)
+
+Fecha de ingreso
+
+Precalificación rápida:
+
+Tipo de caso (matrimonio con extranjero, bancarrota, detención, otro).
+
+Urgencia estimada.
+
+Antecedentes previos (ha tenido casos migratorios antes, procesos previos).
+
+2. Clasificación — ¿Consulta gratuita o paga?
+
+Criterios clave para calificar a consulta paga con abogado:
+
+Tiene antecedentes legales o migratorios previos complejos.
+
+El caso implica riesgo alto (ej. detención, deportación, procesos denegados).
+
+Se requieren documentos o análisis legal especializado.
+
+Si cumple ≥ 1 de los criterios → Ruta Consulta Paga con Abogado.
+Si no cumple → Ruta Consulta Gratuita con Intake.
+
+RUTA 1 — Consulta Gratuita con Intake
+
+Objetivo: Calificar el caso y buscar conversión con guion de cierre.
+
+Contacto inicial
+
+Presentación + motivo de la llamada.
+
+Escuchar y entender contexto del cliente.
+
+Usar script con preguntas clave para detectar necesidades.
+
+Calificación y cierre
+
+Explicar proceso gratuito y beneficios.
+
+Agendar cita con intake especialista.
+
+Enviar confirmación por email/WhatsApp.
+
+Post-cita gratuita
+
+Si el caso requiere abogado → derivar a Ruta 2.
+
+Si no → ofrecer otros servicios o referir a otro bufete.
+
+Registrar resultado y motivos en CRM.
+
+RUTA 2 — Consulta Paga con Abogado
+
+Objetivo: Asegurar que el cliente entienda el valor y el motivo del pago.
+
+Contacto inicial
+
+Presentación + motivo de clasificación como caso complejo.
+
+Explicar claramente por qué requiere abogado y no intake.
+
+Justificar valor de la consulta (ej. experiencia, especialización).
+
+Cierre y pago
+
+Mostrar beneficios: solución a largo plazo, evitar riesgos, estrategia legal sólida.
+
+Facilitar métodos de pago y confirmación inmediata.
+
+Agendar con abogado.
+
+Post-cita paga
+
+Registrar resultado (caso aceptado / rechazado).
+
+Si rechazado, documentar razones (precio, urgencia, falta de confianza, etc.).
+
+Alimentar base de datos para análisis de objeciones.
+
+3. Seguimiento general (para ambas rutas)
+
+No show: reagendar en menos de 24 h, preguntar motivo y registrar.
+
+Dashboard de métricas:
+
+% de conversión en gratuita y paga
+
+Principales motivos de no pago
+
+Rendimiento por agente intake
+
+Retroalimentación semanal: reunión de equipo para afinar guiones y procesos.
